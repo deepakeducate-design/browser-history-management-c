@@ -4,16 +4,6 @@ A beginner-friendly, console-based application built in **C** that simulates rea
 
 ---
 
-## 📋 Student & Project Details
-
-* **Serial No.:** 7
-* **Student Name:** Deepak
-* **Roll No.:** 25EACCS083
-* **Language:** C (Console-Based)
-* **Data Structures Used:** Doubly Linked List & Stack
-
----
-
 ## 🎯 Project Overview
 
 Modern web browsers allow users to move seamlessly backward and forward across visited web pages and restore recently closed tabs (`Ctrl + Shift + T`). This project models that exact behavior in a lightweight C console application:
@@ -130,10 +120,4 @@ Choice: 5
 Restoring -> Opened: google.com
 ```
 
----
 
-## 🎤 Viva & Presentation Key Points
-
-* **Why Doubly Linked List over an Array?** Arrays have a fixed size and require $O(n)$ element shifting when deleting a page in the middle. A Doubly Linked List grows dynamically and supports $O(1)$ deletion and two-way traversal.
-* **Why Doubly Linked List over a Singly Linked List?** A Singly Linked List only stores a `next` pointer, making backward navigation (`Back` button) $O(n)$. A `prev` pointer makes `Back` instant ($O(1)$).
-* **Why Stack for Reopening Closed Pages?** Browsers restore closed tabs in **Last-In, First-Out (LIFO)** order—the most recently closed tab is always reopened first.
